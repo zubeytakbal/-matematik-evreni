@@ -1,7 +1,7 @@
 {
-  "name": "matematik-evreni",
+  "name": "math-world",
   "version": "1.0.0",
-  "description": "Khan Academy esintili, fonksiyon-limit-türev-integral odaklı bir landing page taslağı. Statik dosyalarla çalışır; index.html dosyasını tarayıcıda açman yeterli.",
+  "description": "Math World: Khan Academy esintili, fonksiyon-limit-türev-integral odaklı bir landing page taslağı. Statik dosyalarla çalışır; index.html dosyasını tarayıcıda açman yeterli.",
   "main": "server.js",
   "type": "commonjs",
   "scripts": {

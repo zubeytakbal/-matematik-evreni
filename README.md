@@ -1,4 +1,4 @@
-# Matematik Evreni
+# Math World
 Khan Academy esintili, fonksiyon-limit-türev-integral odaklı bir landing page taslağı.
 
 ## İçerik
@@ -8,12 +8,12 @@ Khan Academy esintili, fonksiyon-limit-türev-integral odaklı bir landing page 
 
 ## Docusaurus ile geliştirme fikri
 
-Facebook'un açık kaynaklı **[Docusaurus](https://github.com/facebook/docusaurus)** projesi; dokümantasyon, blog ve çoklu dil desteği sunan, React tabanlı bir statik site üreticisi. Matematik Evreni'ni içerik ağırlıklı bir platforma dönüştürmek için Docusaurus'u şu şekilde kullanabilirsin:
+Facebook'un açık kaynaklı **[Docusaurus](https://github.com/facebook/docusaurus)** projesi; dokümantasyon, blog ve çoklu dil desteği sunan, React tabanlı bir statik site üreticisi. Math World'ü içerik ağırlıklı bir platforma dönüştürmek için Docusaurus'u şu şekilde kullanabilirsin:
 
 1. **Docusaurus şablonunu klonla**
    ```bash
-   npx create-docusaurus@latest matematik-evreni-docs classic
-   cd matematik-evreni-docs
+   npx create-docusaurus@latest math-world-docs classic
+   cd math-world-docs
    npm install
    npm run start
    ```

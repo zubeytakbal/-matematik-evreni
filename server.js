@@ -49,6 +49,6 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(port, () => {
-  console.log(`Matematik Evreni ${port} portunda yayında.`);
+  console.log(`Math World ${port} portunda yayında.`);
   console.log('Site: http://localhost:' + port);
 });
