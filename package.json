@@ -1,0 +1,18 @@
+{
+  "name": "matematik-evreni",
+  "version": "1.0.0",
+  "description": "Khan Academy esintili, fonksiyon-limit-türev-integral odaklı bir landing page taslağı. Statik dosyalarla çalışır; index.html dosyasını tarayıcıda açman yeterli.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "math",
+    "landing-page",
+    "static",
+    "node-server"
+  ],
+  "author": "",
+  "license": "ISC"
+}
