@@ -256,6 +256,12 @@ main {
   gap: 18px;
 }
 
+.docs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+
 .card {
   background: rgba(255, 255, 255, 0.02);
   border: 1px solid var(--border);
@@ -289,6 +295,28 @@ main {
 .card ul {
   padding-left: 18px;
   color: var(--muted);
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.pill.subtle {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--muted);
+  border: 1px solid var(--border);
+  margin-top: 10px;
+  font-size: 12px;
+  letter-spacing: 0.2px;
 }
 
 .pathways .timeline {

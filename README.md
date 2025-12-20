@@ -6,6 +6,33 @@ Khan Academy esintili, fonksiyon-limit-türev-integral odaklı bir landing page 
 - Basit ilerleme kartı ve çağrı butonları
 - E-posta formu (demo) başarı mesajı gösterir
 
+## Docusaurus ile geliştirme fikri
+
+Facebook'un açık kaynaklı **[Docusaurus](https://github.com/facebook/docusaurus)** projesi; dokümantasyon, blog ve çoklu dil desteği sunan, React tabanlı bir statik site üreticisi. Matematik Evreni'ni içerik ağırlıklı bir platforma dönüştürmek için Docusaurus'u şu şekilde kullanabilirsin:
+
+1. **Docusaurus şablonunu klonla**
+   ```bash
+   npx create-docusaurus@latest matematik-evreni-docs classic
+   cd matematik-evreni-docs
+   npm install
+   npm run start
+   ```
+   Bu komut klasik tema ile lokal geliştirme sunucusunu (varsayılan 3000) açar.
+
+2. **Bu depo ile entegrasyon**
+   - `static/` klasörüne mevcut `styles.css`, `script.js` ve görselleri ekle; `index.html` içindeki ana içerik bloklarını `src/pages/index.js` içine JSX olarak taşı.
+   - `docusaurus.config.js` içinde site adı, footer linkleri ve navbar ögelerini "Fonksiyonlar", "Limit", "Türev", "İntegral" gibi bölümlerle doldur.
+   - `docs/` klasöründe her konu için Markdown sayfaları aç (örn. `docs/fonksiyonlar/giris.md`) ve `sidebar.js` ile gezinme ağaçlarını tanımla.
+
+3. **Dağıtım**
+   ```bash
+   npm run build
+   npm run serve
+   ```
+   Üretilen `build/` klasörü statik dosya olarak herhangi bir sunucuya (Netlify, Vercel veya kendi Node sunucun) aktarılabilir.
+
+Bu repo kısa vadede statik HTML/CSS için hafif bir başlangıç sağlar; yukarıdaki adımlar Docusaurus'a geçişte izlemen gereken yolu özetler.
+
 ## Kullanım
 ### Hızlı önizleme
 1. Depoyu klonla veya indirdiğin klasöre gir.
